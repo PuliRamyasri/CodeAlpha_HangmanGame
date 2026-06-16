@@ -1,7 +1,7 @@
 import random
 
 def hangman():
-    words = ["python", "alpha", "internship", "programming", "code"]
+    words = ["python", "alpha", "internship", "programming", "code", "developer"]
     # Randomly select a word each time
     word = random.choice(words)
     guessed = ["_"] * len(word)
